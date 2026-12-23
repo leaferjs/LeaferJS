@@ -98,7 +98,7 @@ The following repositories are integrated as Git submodules:
 | [leafer-game](https://github.com/leaferjs/leafer-game)     | 🎮 Game development                        |
 | [leafer-editor](https://github.com/leaferjs/leafer-editor) | 🛠️ Graphics editors                        |
 
-### 🛠️ Local Development
+### 💻 Local Development
 
 Get your local development environment up and running in just three steps.
 

@@ -100,7 +100,7 @@ Leafer 致力于打造前沿的 2D 和未来的 3D 引擎技术，希望创造�
 | [leafer-game](https://github.com/leaferjs/leafer-game)     | 🎮 游戏场景          |
 | [leafer-editor](https://github.com/leaferjs/leafer-editor) | 🛠️ 编辑器场景        |
 
-### 🛠️ 本地开发
+### 💻 本地开发
 
 只需三步，即可启动本地开发环境。
 
