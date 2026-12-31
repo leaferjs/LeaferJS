@@ -8,7 +8,7 @@ English | [中文](./README-CN.md)
 
 <p align="center">
   <a href="https://www.leaferjs.com" target="_blank">
-    <img src="https://www.leaferjs.com/svg/logo/mascot-logo.svg?d=1222" width=600 alt="LeaferJS" />
+    <img src="https://www.leaferjs.com/image/watercolor-logo.jpg?d=122810" width=700 alt="LeaferJS" />
   </a>
 </p>
 
@@ -191,6 +191,8 @@ LeaferJS provides high-performance, extensible graphics interaction and editing 
 - 📊 **Industrial visualization:** Power system visualization with tens of thousands of nodes, flowcharts, asset monitoring, and large-scale topology diagrams.
 - 🎬 **Digital content generation:** Batch image and poster generation, video frame rendering in Node.js, and interactive HTML5 experiences.
 - 🎮 **Interactive applications:** Casual games, interactive brand experiences, and highly interactive large-screen data dashboards.
+
+[More product application scenarios](https://www.leaferjs.com/use-cases/)
 
 ## 🔥 Performance (Graphics Interaction and Editing)
 

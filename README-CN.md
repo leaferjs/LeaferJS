@@ -8,7 +8,7 @@
 
 <p align="center">
   <a href="https://www.leaferjs.com" target="_blank">
-    <img src="https://www.leaferjs.com/svg/logo/mascot-logo.svg?d=1222" width=600 alt="LeaferJS" />
+    <img src="https://www.leaferjs.com/image/watercolor-logo.jpg?d=122810" width=700 alt="LeaferJS" />
   </a>
 </p>
 
@@ -191,6 +191,8 @@ LeaferJS 提供高性能、易扩展的图形交互与编辑能力，适用于�
 - 📊 **工业可视化：** 万级节点电力组态、流程图、资产监控、大规模拓扑图。
 - 🎬 **数字内容生成：** 批量生成图片/海报、短视频帧渲染（Node.js 端）、互动 H5。
 - 🎮 **互动应用：** 轻量小游戏、品牌互动应用、高频交互数据大屏。
+
+[更多产品应用场景](https://www.leaferjs.com/use-cases/)
 
 ## 🔥 性能表现（图形交互与编辑）
 
